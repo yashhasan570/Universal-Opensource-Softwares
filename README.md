@@ -200,7 +200,7 @@ A curated collection of **304 free, open-source softwares** worth keeping on eve
 - [Palmr](https://github.com/kyantech/Palmr) - An open-source file-sharing platform focused on privacy and security. (License: Apache-2.0)
 - [komi-store](https://github.com/komi-store/komi-store) - A free, open-source app store for GitHub, Codeberg and Forgejo releases. (License: Apache-2.0)
 - [Nextcloud](https://github.com/nextcloud/server) - The self-hosted productivity platform: files, calendar, contacts and more. (License: AGPL-3.0)
-- [File Browser](https://github.com/filebrowser/filebrowser) - A web-based file manager for your server. (License: Apache-2.0)
+- [File Browser Next](https://github.com/FilebrowserNext/filebrowserNEXT) - A web-based file manager for your server. (License: Apache-2.0)
 - [Alist](https://github.com/AlistGo/alist) - Browse all your cloud storages in one place. (License: AGPL-3.0)
 - [MinIO](https://github.com/minio/minio) - S3-compatible object storage. (License: AGPL-3.0)
 - [Rclone](https://github.com/rclone/rclone) - Sync files across 70+ cloud providers. (License: MIT)
