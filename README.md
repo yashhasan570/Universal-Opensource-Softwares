@@ -342,7 +342,7 @@ A curated collection of **304 free, open-source softwares** worth keeping on eve
 - [Gogs](https://github.com/gogs/gogs) - Painless self-hosted Git service. (License: MIT)
 - [Strapi](https://github.com/strapi/strapi) - Headless CMS built on Node.js. (License: MIT)
 - [Decap CMS](https://github.com/decaporg/decap-cms) - Git-based CMS for static site generators. (License: MIT)
-- [PocketBase](https://github.com/pocketbase/pocketbase) - Backend in one file with auth, database and files. (License: MIT)
+- [PocketBase](https://ganigeorgiev.com/pocketbase) - Backend in one file with auth, database and files. (License: MIT)
 - [Supabase](https://github.com/supabase/supabase) - Open Firebase alternative built on Postgres. (License: Apache-2.0)
 - [dockur/windows](https://github.com/dockur/windows) - Run Windows inside a Docker container. (License: MIT)
 - [UTM](https://github.com/utmapp/UTM) - Virtual machines on macOS and iOS. (License: Apache-2.0)
