@@ -202,7 +202,7 @@ A curated collection of **304 free, open-source softwares** worth keeping on eve
 - [Nextcloud](https://github.com/nextcloud/server) - The self-hosted productivity platform: files, calendar, contacts and more. (License: AGPL-3.0)
 - [File Browser Next](https://github.com/FilebrowserNext/filebrowserNEXT) - A web-based file manager for your server. (License: Apache-2.0)
 - [Alist](https://github.com/AlistGo/alist) - Browse all your cloud storages in one place. (License: AGPL-3.0)
-- [MinIO](https://github.com/minio/minio) - S3-compatible object storage. (License: AGPL-3.0)
+- [SeaweedFS](https://github.com/seaweedfs/seaweedfs) - S3-compatible distributed object storage. (License: Apache-2.0)
 - [Rclone](https://github.com/rclone/rclone) - Sync files across 70+ cloud providers. (License: MIT)
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - Cross-platform file explorer with a unified library. (License: Apache-2.0)
 - [JuiceFS](https://github.com/juicedata/juicefs) - POSIX file system on top of object storage. (License: Apache-2.0)
