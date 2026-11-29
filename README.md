@@ -306,7 +306,7 @@ A curated collection of **304 free, open-source softwares** worth keeping on eve
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry observability and APM. (License: MIT)
 - [Graylog](https://github.com/Graylog2/graylog2-server) - Centralized log management. (License: SSPL-1.0)
 - [Sentry](https://github.com/getsentry/sentry) - Error tracking and performance monitoring. (License: FSL-1.1)
-- [Watchtower](https://github.com/containrrr/watchtower) - Automatically update running Docker containers. (License: Apache-2.0)
+- [Watchtower](https://github.com/nicholas-fedor/watchtower) - Automatically update running Docker containers. (License: Apache-2.0)
 - [Heimdall](https://github.com/linuxserver/Heimdall) - Dashboard linking all your self-hosted apps. (License: MIT)
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Lightweight microVMs for serverless workloads. (License: Apache-2.0)
 - [OpenSearch](https://github.com/opensearch-project/OpenSearch) - Search and analytics engine, Elasticsearch fork. (License: Apache-2.0)
