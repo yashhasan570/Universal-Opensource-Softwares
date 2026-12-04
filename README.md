@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **304 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **305 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated collection of **304 free, open-source softwares** worth keeping on eve
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (19)
 - [💰 Finance & Data](#finance--data) (5)
 - [🏢 Business & Work](#business--work) (9)
-- [📡 Server & Infrastructure](#server--infrastructure) (29)
+- [📡 Server & Infrastructure](#server--infrastructure) (210)
 - [🛠 Developer Tools](#developer-tools) (57)
 
 
@@ -314,6 +314,7 @@ A curated collection of **304 free, open-source softwares** worth keeping on eve
 - [ClickHouse](https://github.com/ClickHouse/ClickHouse) - Fast columnar database for analytics. (License: Apache-2.0)
 - [NetBox](https://github.com/netbox-community/netbox) - Source of truth for network infrastructure. (License: Apache-2.0)
 - [LibreNMS](https://github.com/LibreNMS/LibreNMS) - Network monitoring for routers, switches and servers. (License: GPL-3.0)
+- [Beszel](https://github.com/henrygd/beszel) - Lightweight server monitoring hub with Docker stats, alerts and historical data. (License: MIT)
 
 ## 🛠 Developer Tools
 
