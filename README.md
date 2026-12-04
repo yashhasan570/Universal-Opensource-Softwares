@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **307 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **308 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -18,7 +18,7 @@ A curated collection of **307 free, open-source softwares** worth keeping on eve
 - [🏠 Home & Lifestyle](#home--lifestyle) (9)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (19)
-- [💰 Finance & Data](#finance--data) (6)
+- [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (9)
 - [📡 Server & Infrastructure](#server--infrastructure) (31)
 - [🛠 Developer Tools](#developer-tools) (57)
@@ -271,6 +271,7 @@ A curated collection of **307 free, open-source softwares** worth keeping on eve
 - [Superset](https://github.com/apache/superset) - Modern data exploration and BI dashboards. (License: Apache-2.0)
 - [PostHog](https://github.com/PostHog/posthog) - Product analytics you can self-host. (License: MIT)
 - [Wallos](https://github.com/ellite/Wallos) - Self-hosted subscription tracker that visualizes your recurring payments. (License: GPL-3.0)
+- [Firefly III](https://github.com/firefly-iii/firefly-iii) - A personal finances manager for expenses, budgets and accounts. (License: AGPL-3.0)
 
 ## 🏢 Business & Work
 
