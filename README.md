@@ -20,7 +20,7 @@ A curated collection of **306 free, open-source softwares** worth keeping on eve
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (19)
 - [💰 Finance & Data](#finance--data) (5)
 - [🏢 Business & Work](#business--work) (9)
-- [📡 Server & Infrastructure](#server--infrastructure) (210)
+- [📡 Server & Infrastructure](#server--infrastructure) (31)
 - [🛠 Developer Tools](#developer-tools) (57)
 
 
