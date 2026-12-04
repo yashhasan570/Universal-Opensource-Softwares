@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **308 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **309 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -17,7 +17,7 @@ A curated collection of **308 free, open-source softwares** worth keeping on eve
 - [📱 Devices & Sync](#devices--sync) (9)
 - [🏠 Home & Lifestyle](#home--lifestyle) (9)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
-- [🌐 Internet, News & Downloads](#internet-news--downloads) (19)
+- [🌐 Internet, News & Downloads](#internet-news--downloads) (20)
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (9)
 - [📡 Server & Infrastructure](#server--infrastructure) (31)
@@ -262,6 +262,7 @@ A curated collection of **308 free, open-source softwares** worth keeping on eve
 - [aria2](https://github.com/aria2/aria2) - Lightweight multi-protocol download utility. (License: GPL-2.0)
 - [PrivateBin](https://github.com/PrivateBin/PrivateBin) - Minimal pastebin where the server cannot read pastes. (License: Apache-2.0)
 - [Jackett](https://github.com/Jackett/Jackett) - Proxy that unlocks torrent indexer APIs. (License: GPL-2.0)
+- [Miniflux](https://github.com/miniflux/v2) - Minimalist and opinionated self-hosted feed reader. (License: Apache-2.0)
 
 ## 💰 Finance & Data
 
