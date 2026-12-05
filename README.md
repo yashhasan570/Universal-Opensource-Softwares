@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **318 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **319 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -10,7 +10,7 @@ A curated collection of **318 free, open-source softwares** worth keeping on eve
 - [🎮 Games & Emulation](#games--emulation) (15)
 - [🎨 Creative & Editing](#creative--editing) (21)
 - [🤖 Personal AI](#personal-ai) (16)
-- [🗂 Productivity & Knowledge](#productivity--knowledge) (41)
+- [🗂 Productivity & Knowledge](#productivity--knowledge) (42)
 - [💬 Communication & Social](#communication--social) (15)
 - [🔐 Security & Privacy](#security--privacy) (15)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (15)
@@ -156,6 +156,7 @@ A curated collection of **318 free, open-source softwares** worth keeping on eve
 - [pympress](https://github.com/Cimbali/pympress) - PDF presentation reader for dual screens. (License: GPL-2.0)
 - [NVDA](https://github.com/nvaccess/nvda) - Free screen reader for blind users. (License: GPL-2.0+)
 - [Logseq](https://github.com/logseq/logseq) - A privacy-first, local-first knowledge base and outliner with backlinks. (License: AGPL-3.0)
+- [Zettlr](https://github.com/Zettlr/Zettlr) - A Markdown editor built for academic writing and publishing. (License: GPL-3.0)
 
 ## 💬 Communication & Social
 
