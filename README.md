@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **317 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **318 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -21,7 +21,7 @@ A curated collection of **317 free, open-source softwares** worth keeping on eve
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (9)
 - [📡 Server & Infrastructure](#server--infrastructure) (31)
-- [🛠 Developer Tools](#developer-tools) (58)
+- [🛠 Developer Tools](#developer-tools) (59)
 
 
 ## 🎬 Media & Entertainment
@@ -389,6 +389,7 @@ A curated collection of **317 free, open-source softwares** worth keeping on eve
 - [Printrun](https://github.com/kliment/Printrun) - 3D printer control suite. (License: GPL-3.0)
 - [Worth Calculator](https://github.com/Zippland/worth-calculator) - Calculate what your job offer is really worth. (License: MIT)
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Intercept and inspect HTTP traffic in the terminal. (License: MIT)
+- [Gitea](https://github.com/go-gitea/gitea) - A painless, self-hosted Git service for your own servers. (License: MIT)
 
 ## Contributing
 
