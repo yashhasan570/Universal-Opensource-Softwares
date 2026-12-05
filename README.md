@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **311 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **317 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -14,14 +14,14 @@ A curated collection of **311 free, open-source softwares** worth keeping on eve
 - [💬 Communication & Social](#communication--social) (15)
 - [🔐 Security & Privacy](#security--privacy) (15)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (15)
-- [📱 Devices & Sync](#devices--sync) (9)
-- [🏠 Home & Lifestyle](#home--lifestyle) (9)
+- [📱 Devices & Sync](#devices--sync) (12)
+- [🏠 Home & Lifestyle](#home--lifestyle) (12)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (20)
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (9)
 - [📡 Server & Infrastructure](#server--infrastructure) (31)
-- [🛠 Developer Tools](#developer-tools) (57)
+- [🛠 Developer Tools](#developer-tools) (58)
 
 
 ## 🎬 Media & Entertainment
