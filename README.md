@@ -223,6 +223,10 @@ A curated collection of **311 free, open-source softwares** worth keeping on eve
 - [Mole](https://github.com/tw93/Mole) - Open-source Mac and PC cleaner. (License: GPL-3.0)
 - [RustDesk](https://github.com/rustdesk/rustdesk) - Self-hosted remote desktop software. (License: AGPL-3.0)
 
+- [Dolphin](https://github.com/dolphin-emu/dolphin) - GameCube and Wii emulator with high compatibility and upscaling. (License: GPL-2.0)
+- [melonDS](https://github.com/melonDS-emu/melonDS) - Nintendo DS emulator aiming at speed and accuracy. (License: GPL-3.0)
+- [Lutris](https://github.com/lutris/lutris) - Open gaming platform that manages and launches games from every store and emulator. (License: GPL-3.0)
+
 ## 🏠 Home & Lifestyle
 
 - [Mealie](https://github.com/mealie-recipes/mealie) - A self-hosted recipe manager and meal planner. (License: AGPL-3.0)
@@ -234,6 +238,9 @@ A curated collection of **311 free, open-source softwares** worth keeping on eve
 - [Echo-Loop](https://github.com/echo-loop/Echo-Loop) - An English listening trainer: intensive listening, shadowing and spaced review. (License: AGPL-3.0)
 - [FoodYou](https://github.com/maksimowiczm/FoodYou) - A free, privacy-focused food diary and nutrition tracker for Android. (License: GPL-3.0)
 - [Monica](https://github.com/monicahq/monica) - Personal relationship manager. (License: AGPL-3.0)
+- [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) - Self-hosted recipe manager with imports, meal planning and shopping lists. (License: AGPL-3.0 with Commons Clause)
+- [Homebox](https://github.com/sysadminsmedia/homebox) - Self-hosted home inventory and storage organizer. (License: AGPL-3.0)
+- [wger](https://github.com/wger-project/wger) - Self-hosted workout, exercise and body-weight tracker. (License: AGPL-3.0)
 
 ## 🧭 Maps & Smart Home
 
