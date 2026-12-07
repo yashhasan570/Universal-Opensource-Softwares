@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **324 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **325 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -19,7 +19,7 @@ A curated collection of **324 free, open-source softwares** worth keeping on eve
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (21)
 - [💰 Finance & Data](#finance--data) (7)
-- [🏢 Business & Work](#business--work) (9)
+- [🏢 Business & Work](#business--work) (10)
 - [📡 Server & Infrastructure](#server--infrastructure) (31)
 - [🛠 Developer Tools](#developer-tools) (59)
 
@@ -300,6 +300,7 @@ A curated collection of **324 free, open-source softwares** worth keeping on eve
 - [Odoo](https://github.com/odoo/odoo) - Full ERP with sales, inventory, accounting and CRM. (License: LGPL-3.0)
 - [Medusa](https://github.com/medusajs/medusa) - Headless commerce platform for custom storefronts. (License: MIT)
 - [pretix](https://github.com/pretix/pretix) - Event ticketing software you can self-host. (License: AGPL-3.0)
+- [Docmost](https://github.com/docmost/docmost) - An open-source collaborative wiki and documentation platform for teams. (License: AGPL-3.0)
 
 ## 📡 Server & Infrastructure
 
