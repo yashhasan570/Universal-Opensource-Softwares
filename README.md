@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **323 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **324 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -13,7 +13,7 @@ A curated collection of **323 free, open-source softwares** worth keeping on eve
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (44)
 - [💬 Communication & Social](#communication--social) (15)
 - [🔐 Security & Privacy](#security--privacy) (15)
-- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (15)
+- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (16)
 - [📱 Devices & Sync](#devices--sync) (12)
 - [🏠 Home & Lifestyle](#home--lifestyle) (12)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
@@ -214,6 +214,7 @@ A curated collection of **323 free, open-source softwares** worth keeping on eve
 - [JuiceFS](https://github.com/juicedata/juicefs) - POSIX file system on top of object storage. (License: Apache-2.0)
 - [croc](https://github.com/schollz/croc) - Easily send files between computers. (License: MIT)
 - [Calibre](https://github.com/kovidgoyal/calibre) - E-book library management and conversion. (License: GPL-3.0)
+- [Papermerge](https://github.com/papermerge/papermerge-core) - Scans, OCRs and organizes your paper documents like a digital archive. (License: Apache-2.0)
 
 ## 📱 Devices & Sync
 
