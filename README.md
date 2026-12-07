@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **325 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **326 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated collection of **325 free, open-source softwares** worth keeping on eve
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (21)
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (10)
-- [📡 Server & Infrastructure](#server--infrastructure) (31)
+- [📡 Server & Infrastructure](#server--infrastructure) (32)
 - [🛠 Developer Tools](#developer-tools) (59)
 
 
@@ -335,6 +335,7 @@ A curated collection of **325 free, open-source softwares** worth keeping on eve
 - [LibreNMS](https://github.com/LibreNMS/LibreNMS) - Network monitoring for routers, switches and servers. (License: GPL-3.0)
 - [Beszel](https://github.com/henrygd/beszel) - Lightweight server monitoring hub with Docker stats, alerts and historical data. (License: MIT)
 - [Dockge](https://github.com/louislam/dockge) - A fancy, easy-to-use dashboard for managing Docker Compose stacks. (License: MIT)
+- [Matomo](https://github.com/matomo-org/matomo) - Self-hosted, privacy-first web analytics, the ethical Google Analytics alternative. (License: GPL-3.0)
 
 ## 🛠 Developer Tools
 
