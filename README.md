@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **339 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **340 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated collection of **339 free, open-source softwares** worth keeping on eve
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (21)
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (10)
-- [📡 Server & Infrastructure](#server--infrastructure) (32)
+- [📡 Server & Infrastructure](#server--infrastructure) (33)
 - [🛠 Developer Tools](#developer-tools) (59)
 
 
@@ -349,6 +349,7 @@ A curated collection of **339 free, open-source softwares** worth keeping on eve
 - [Beszel](https://github.com/henrygd/beszel) - Lightweight server monitoring hub with Docker stats, alerts and historical data. (License: MIT)
 - [Dockge](https://github.com/louislam/dockge) - A fancy, easy-to-use dashboard for managing Docker Compose stacks. (License: MIT)
 - [Matomo](https://github.com/matomo-org/matomo) - Self-hosted, privacy-first web analytics, the ethical Google Analytics alternative. (License: GPL-3.0)
+- [Glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place. (License: AGPL-3.0)
 
 ## 🛠 Developer Tools
 
