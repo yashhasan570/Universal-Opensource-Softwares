@@ -51,6 +51,8 @@ A curated collection of **326 free, open-source softwares** worth keeping on eve
 - [SRS](https://github.com/ossrs/srs) - Live streaming media server for RTMP and WebRTC. (License: MIT)
 - [Stellarium](https://github.com/Stellarium/stellarium) - Realistic sky and planetarium software. (License: GPL-2.0)
 - [Lidarr](https://github.com/Lidarr/Lidarr) - Music library automation, Sonarr for music. (License: GPL-3.0)
+- [Kavita](https://github.com/Kareadita/Kavita) - Self-hosted server for comics, manga, ebooks and magazines. (License: GPL-3.0)
+- [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming with chat, your own Twitch. (License: MIT)
 
 ## 🎮 Games & Emulation
 
@@ -160,6 +162,8 @@ A curated collection of **326 free, open-source softwares** worth keeping on eve
 - [Zettlr](https://github.com/Zettlr/Zettlr) - A Markdown editor built for academic writing and publishing. (License: GPL-3.0)
 - [Siyuan](https://github.com/siyuan-note/siyuan) - A privacy-first, self-hosted knowledge workspace built on local-first blocks. (License: AGPL-3.0)
 - [Notesnook](https://github.com/streetwriters/notesnook) - End-to-end encrypted notes that stay private and sync everywhere. (License: GPL-3.0)
+- [linkding](https://github.com/sissbruecker/linkding) - Minimal, fast self-hosted bookmark manager. (License: MIT)
+- [Linkwarden](https://github.com/linkwarden/linkwarden) - Collaborative bookmark manager that archives pages. (License: AGPL-3.0)
 
 ## 💬 Communication & Social
 
@@ -178,6 +182,8 @@ A curated collection of **326 free, open-source softwares** worth keeping on eve
 - [Pixelfed](https://github.com/pixelfed/pixelfed) - Fediverse photo sharing network. (License: AGPL-3.0)
 - [Element](https://github.com/element-hq/element-web) - Web client for Matrix chat servers. (License: AGPL-3.0)
 - [Roundcube](https://github.com/roundcube/roundcubemail) - Browser-based webmail client. (License: GPL-3.0)
+- [Zulip](https://github.com/zulip/zulip) - Team chat with topic-threaded conversations. (License: Apache-2.0)
+- [Chatwoot](https://github.com/chatwoot/chatwoot) - Self-hosted customer-support inbox for web, email and social channels. (License: MIT (community edition))
 
 ## 🔐 Security & Privacy
 
@@ -215,6 +221,7 @@ A curated collection of **326 free, open-source softwares** worth keeping on eve
 - [croc](https://github.com/schollz/croc) - Easily send files between computers. (License: MIT)
 - [Calibre](https://github.com/kovidgoyal/calibre) - E-book library management and conversion. (License: GPL-3.0)
 - [Papermerge](https://github.com/papermerge/papermerge-core) - Scans, OCRs and organizes your paper documents like a digital archive. (License: Apache-2.0)
+- [PhotoPrism](https://github.com/photoprism/photoprism) - Self-hosted photo library with AI-powered search and face detection. (License: AGPL-3.0)
 
 ## 📱 Devices & Sync
 
