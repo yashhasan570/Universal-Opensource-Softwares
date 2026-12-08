@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **353 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **354 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -12,7 +12,7 @@ A curated collection of **353 free, open-source softwares** worth keeping on eve
 - [🤖 Personal AI](#personal-ai) (23)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (46)
 - [💬 Communication & Social](#communication--social) (17)
-- [🔐 Security & Privacy](#security--privacy) (16)
+- [🔐 Security & Privacy](#security--privacy) (17)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
 - [📱 Devices & Sync](#devices--sync) (13)
 - [🏠 Home & Lifestyle](#home--lifestyle) (12)
@@ -213,6 +213,7 @@ A curated collection of **353 free, open-source softwares** worth keeping on eve
 - [v2rayNG](https://github.com/2dust/v2rayNG) - Android proxy client for V2Ray and Xray. (License: GPL-3.0)
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - A lightweight Rust server compatible with all Bitwarden clients. (License: AGPL-3.0)
 - [Tuta](https://github.com/tutao/tutanota) - Tutanota, an end-to-end encrypted email service with a strong focus on privacy. (License: GPL-3.0)
+- [2FAuth](https://github.com/Bubka/2FAuth) - A web app to manage your Two-Factor Authentication accounts and codes. (License: AGPL-3.0)
 
 ## 💾 Photos, Files & Personal Cloud
 
