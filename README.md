@@ -2,12 +2,12 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **350 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **351 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
 - [🎬 Media & Entertainment](#media--entertainment) (29)
-- [🎮 Games & Emulation](#games--emulation) (15)
+- [🎮 Games & Emulation](#games--emulation) (16)
 - [🎨 Creative & Editing](#creative--editing) (22)
 - [🤖 Personal AI](#personal-ai) (23)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (46)
@@ -73,6 +73,7 @@ A curated collection of **350 free, open-source softwares** worth keeping on eve
 - [PCSX2](https://github.com/pcsx2/pcsx2) - PlayStation 2 emulator. (License: GPL-3.0)
 - [Sunshine](https://github.com/LizardByte/Sunshine) - Stream your PC games to other devices. (License: GPL-3.0)
 - [RomM](https://github.com/rommapp/romm) - Self-hosted video game ROM library manager. (License: AGPL-3.0)
+- [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) - An open-source, turn-based strategy game with a high fantasy theme. (License: GPL-2.0)
 
 ## 🎨 Creative & Editing
 
