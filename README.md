@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **338 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **339 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -13,7 +13,7 @@ A curated collection of **338 free, open-source softwares** worth keeping on eve
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (46)
 - [💬 Communication & Social](#communication--social) (17)
 - [🔐 Security & Privacy](#security--privacy) (15)
-- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (17)
+- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
 - [📱 Devices & Sync](#devices--sync) (12)
 - [🏠 Home & Lifestyle](#home--lifestyle) (12)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
@@ -227,6 +227,7 @@ A curated collection of **338 free, open-source softwares** worth keeping on eve
 - [Calibre](https://github.com/kovidgoyal/calibre) - E-book library management and conversion. (License: GPL-3.0)
 - [Papermerge](https://github.com/papermerge/papermerge-core) - Scans, OCRs and organizes your paper documents like a digital archive. (License: Apache-2.0)
 - [PhotoPrism](https://github.com/photoprism/photoprism) - Self-hosted photo library with AI-powered search and face detection. (License: AGPL-3.0)
+- [copyparty](https://github.com/9001/copyparty) - Portable file server with accelerated resumable uploads, dedup and WebDAV. (License: MIT)
 
 ## 📱 Devices & Sync
 
