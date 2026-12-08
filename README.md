@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **357 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **358 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -14,7 +14,7 @@ A curated collection of **357 free, open-source softwares** worth keeping on eve
 - [💬 Communication & Social](#communication--social) (17)
 - [🔐 Security & Privacy](#security--privacy) (17)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
-- [📱 Devices & Sync](#devices--sync) (13)
+- [📱 Devices & Sync](#devices--sync) (14)
 - [🏠 Home & Lifestyle](#home--lifestyle) (13)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (25)
@@ -253,6 +253,7 @@ A curated collection of **357 free, open-source softwares** worth keeping on eve
 - [melonDS](https://github.com/melonDS-emu/melonDS) - Nintendo DS emulator aiming at speed and accuracy. (License: GPL-3.0)
 - [Lutris](https://github.com/lutris/lutris) - Open gaming platform that manages and launches games from every store and emulator. (License: GPL-3.0)
 - [UpSnap](https://github.com/seriousm4x/UpSnap) - A simple Wake-on-LAN web app to wake your devices. (License: MIT)
+- [ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) - A lightweight utility that syncs your clipboard across devices, end-to-end encrypted. (License: GPL-3.0)
 
 ## 🏠 Home & Lifestyle
 
