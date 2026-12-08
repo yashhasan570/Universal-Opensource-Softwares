@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **354 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **355 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -15,7 +15,7 @@ A curated collection of **354 free, open-source softwares** worth keeping on eve
 - [🔐 Security & Privacy](#security--privacy) (17)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
 - [📱 Devices & Sync](#devices--sync) (13)
-- [🏠 Home & Lifestyle](#home--lifestyle) (12)
+- [🏠 Home & Lifestyle](#home--lifestyle) (13)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (24)
 - [💰 Finance & Data](#finance--data) (7)
@@ -267,6 +267,7 @@ A curated collection of **354 free, open-source softwares** worth keeping on eve
 - [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) - Self-hosted recipe manager with imports, meal planning and shopping lists. (License: AGPL-3.0 with Commons Clause)
 - [Homebox](https://github.com/sysadminsmedia/homebox) - Self-hosted home inventory and storage organizer. (License: AGPL-3.0)
 - [wger](https://github.com/wger-project/wger) - Self-hosted workout, exercise and body-weight tracker. (License: AGPL-3.0)
+- [motionEye](https://github.com/motioneye-project/motioneye) - A web frontend for the motion daemon, turning IP cameras into a CCTV system. (License: GPL-3.0)
 
 ## 🧭 Maps & Smart Home
 
