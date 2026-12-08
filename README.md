@@ -2,14 +2,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **334 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **335 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
 - [🎬 Media & Entertainment](#media--entertainment) (27)
 - [🎮 Games & Emulation](#games--emulation) (15)
 - [🎨 Creative & Editing](#creative--editing) (21)
-- [🤖 Personal AI](#personal-ai) (18)
+- [🤖 Personal AI](#personal-ai) (19)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (46)
 - [💬 Communication & Social](#communication--social) (17)
 - [🔐 Security & Privacy](#security--privacy) (15)
@@ -116,6 +116,7 @@ A curated collection of **334 free, open-source softwares** worth keeping on eve
 - [Khoj](https://github.com/khoj-ai/khoj) - AI second brain that searches your own notes. (License: AGPL-3.0)
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - A desktop workspace to use many AI models and agents in one place. (License: AGPL-3.0)
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Runs LLMs locally on plain CPU or GPU, the engine underneath Ollama. (License: MIT)
+- [Llamafile](https://github.com/mozilla-ai/llamafile) - Run an LLM from a single executable file, nothing to install. (License: Apache-2.0)
 
 ## 🗂 Productivity & Knowledge
 
