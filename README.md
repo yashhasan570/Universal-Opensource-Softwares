@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **355 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **356 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -17,7 +17,7 @@ A curated collection of **355 free, open-source softwares** worth keeping on eve
 - [📱 Devices & Sync](#devices--sync) (13)
 - [🏠 Home & Lifestyle](#home--lifestyle) (13)
 - [🧭 Maps & Smart Home](#maps--smart-home) (5)
-- [🌐 Internet, News & Downloads](#internet-news--downloads) (24)
+- [🌐 Internet, News & Downloads](#internet-news--downloads) (25)
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (10)
 - [📡 Server & Infrastructure](#server--infrastructure) (35)
@@ -303,6 +303,7 @@ A curated collection of **355 free, open-source softwares** worth keeping on eve
 - [MeTube](https://github.com/alexta69/metube) - Self-hosted web UI for yt-dlp to download videos from YouTube and other sites. (License: AGPL-3.0)
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge) - The RSS feed for websites missing one. (License: Unlicense)
 - [Redlib](https://github.com/redlib-org/redlib) - A private front-end for Reddit. (License: AGPL-3.0)
+- [slskd](https://github.com/slskd/slskd) - A modern client-server app for the Soulseek file-sharing network. (License: AGPL-3.0)
 
 ## 💰 Finance & Data
 
