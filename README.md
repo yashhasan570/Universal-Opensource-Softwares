@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **341 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **342 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -21,7 +21,7 @@ A curated collection of **341 free, open-source softwares** worth keeping on eve
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (10)
 - [📡 Server & Infrastructure](#server--infrastructure) (33)
-- [🛠 Developer Tools](#developer-tools) (59)
+- [🛠 Developer Tools](#developer-tools) (60)
 
 
 ## 🎬 Media & Entertainment
@@ -413,6 +413,7 @@ A curated collection of **341 free, open-source softwares** worth keeping on eve
 - [Worth Calculator](https://github.com/Zippland/worth-calculator) - Calculate what your job offer is really worth. (License: MIT)
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Intercept and inspect HTTP traffic in the terminal. (License: MIT)
 - [Gitea](https://github.com/go-gitea/gitea) - A painless, self-hosted Git service for your own servers. (License: MIT)
+- [CyberChef](https://github.com/gchq/CyberChef) - The Cyber Swiss Army Knife: encode, decode, encrypt and analyze data in your browser. (License: Apache-2.0)
 
 ## Contributing
 
