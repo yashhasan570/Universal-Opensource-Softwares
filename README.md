@@ -2,11 +2,11 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **346 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **347 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
-- [🎬 Media & Entertainment](#media--entertainment) (27)
+- [🎬 Media & Entertainment](#media--entertainment) (28)
 - [🎮 Games & Emulation](#games--emulation) (15)
 - [🎨 Creative & Editing](#creative--editing) (22)
 - [🤖 Personal AI](#personal-ai) (23)
@@ -53,6 +53,7 @@ A curated collection of **346 free, open-source softwares** worth keeping on eve
 - [Lidarr](https://github.com/Lidarr/Lidarr) - Music library automation, Sonarr for music. (License: GPL-3.0)
 - [Kavita](https://github.com/Kareadita/Kavita) - Self-hosted server for comics, manga, ebooks and magazines. (License: GPL-3.0)
 - [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming with chat, your own Twitch. (License: MIT)
+- [Seerr](https://github.com/seerr-team/seerr) - Media request and discovery manager for Jellyfin, Plex and Emby. (License: MIT)
 
 ## 🎮 Games & Emulation
 
