@@ -2,13 +2,13 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **342 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **343 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
 - [🎬 Media & Entertainment](#media--entertainment) (27)
 - [🎮 Games & Emulation](#games--emulation) (15)
-- [🎨 Creative & Editing](#creative--editing) (21)
+- [🎨 Creative & Editing](#creative--editing) (22)
 - [🤖 Personal AI](#personal-ai) (23)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (46)
 - [💬 Communication & Social](#communication--social) (17)
@@ -95,6 +95,7 @@ A curated collection of **342 free, open-source softwares** worth keeping on eve
 - [PPT Master](https://github.com/hugohe3/ppt-master) - AI turns documents or topics into real slide decks. (License: MIT)
 - [reveal.js](https://github.com/hakimel/reveal.js) - HTML presentation framework. (License: MIT)
 - [LanguageTool](https://github.com/languagetool-org/languagetool) - Grammar and style checker for 25+ languages. (License: LGPL-2.1)
+- [ConvertX](https://github.com/C4illin/ConvertX) - Self-hosted online file converter supporting 1000+ formats. (License: AGPL-3.0)
 
 ## 🤖 Personal AI
 
