@@ -2,14 +2,14 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **336 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **337 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
 - [🎬 Media & Entertainment](#media--entertainment) (27)
 - [🎮 Games & Emulation](#games--emulation) (15)
 - [🎨 Creative & Editing](#creative--editing) (21)
-- [🤖 Personal AI](#personal-ai) (20)
+- [🤖 Personal AI](#personal-ai) (21)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (46)
 - [💬 Communication & Social](#communication--social) (17)
 - [🔐 Security & Privacy](#security--privacy) (15)
@@ -118,6 +118,7 @@ A curated collection of **336 free, open-source softwares** worth keeping on eve
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Runs LLMs locally on plain CPU or GPU, the engine underneath Ollama. (License: MIT)
 - [Llamafile](https://github.com/mozilla-ai/llamafile) - Run an LLM from a single executable file, nothing to install. (License: Apache-2.0)
 - [Text Generation WebUI](https://github.com/oobabooga/textgen) - A feature-rich desktop app for local LLMs: chat, vision, tool calling. (License: AGPL-3.0)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp) - Runs GGUF AI models locally from one file with a KoboldAI-style UI. (License: AGPL-3.0)
 
 ## 🗂 Productivity & Knowledge
 
