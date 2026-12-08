@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **344 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **345 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated collection of **344 free, open-source softwares** worth keeping on eve
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (21)
 - [💰 Finance & Data](#finance--data) (7)
 - [🏢 Business & Work](#business--work) (10)
-- [📡 Server & Infrastructure](#server--infrastructure) (34)
+- [📡 Server & Infrastructure](#server--infrastructure) (35)
 - [🛠 Developer Tools](#developer-tools) (60)
 
 
@@ -353,6 +353,7 @@ A curated collection of **344 free, open-source softwares** worth keeping on eve
 - [Matomo](https://github.com/matomo-org/matomo) - Self-hosted, privacy-first web analytics, the ethical Google Analytics alternative. (License: GPL-3.0)
 - [Glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place. (License: AGPL-3.0)
 - [Apprise](https://github.com/caronc/apprise) - Push notifications that work with just about every platform. (License: BSD-2-Clause)
+- [APISIX](https://github.com/apache/apisix) - The cloud-native API gateway and AI gateway. (License: Apache-2.0)
 
 ## 🛠 Developer Tools
 
