@@ -55,6 +55,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming with chat, your own Twitch. (License: MIT)
 - [Seerr](https://github.com/seerr-team/seerr) - Media request and discovery manager for Jellyfin, Plex and Emby. (License: MIT)
 - [Snapcast](https://github.com/snapcast/snapcast) - Synchronous multiroom audio player. (License: GPL-3.0)
+- [Tube Archivist](https://github.com/tubearchivist/tubearchivist) - A self-hosted YouTube archive player with subscriptions and search. (License: GPL-3.0)
 
 ## 🎮 Games & Emulation
 
@@ -195,6 +196,10 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Roundcube](https://github.com/roundcube/roundcubemail) - Browser-based webmail client. (License: GPL-3.0)
 - [Zulip](https://github.com/zulip/zulip) - Team chat with topic-threaded conversations. (License: Apache-2.0)
 - [Chatwoot](https://github.com/chatwoot/chatwoot) - Self-hosted customer-support inbox for web, email and social channels. (License: MIT (community edition))
+- [Lemmy](https://github.com/LemmyNet/lemmy) - A federated link aggregator and discussion platform. (License: AGPL-3.0)
+- [Flarum](https://github.com/flarum/framework) - A modern, lightweight forum for communities. (License: MIT)
+- [WriteFreely](https://github.com/writefreely/writefreely) - Clean, federated writing and publishing for blogs. (License: AGPL-3.0)
+- [Misskey](https://github.com/misskey-dev/misskey) - A feature-rich decentralized microblogging platform. (License: AGPL-3.0)
 
 ## 🔐 Security & Privacy
 
@@ -215,6 +220,8 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - A lightweight Rust server compatible with all Bitwarden clients. (License: AGPL-3.0)
 - [Tuta](https://github.com/tutao/tutanota) - Tutanota, an end-to-end encrypted email service with a strong focus on privacy. (License: GPL-3.0)
 - [2FAuth](https://github.com/Bubka/2FAuth) - A web app to manage your Two-Factor Authentication accounts and codes. (License: AGPL-3.0)
+- [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ad blocking and DNS filtering for your whole home. (License: GPL-3.0)
+- [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) - A self-hosted DNS server with ad blocking and DNS-over-TLS. (License: GPL-3.0)
 
 ## 💾 Photos, Files & Personal Cloud
 
@@ -278,6 +285,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Frigate](https://github.com/blakeblackshear/frigate) - AI-powered network video recorder for security cameras. (License: MIT)
 - [StreetComplete](https://github.com/streetcomplete/StreetComplete) - Improve OpenStreetMap by answering simple quests. (License: GPL-3.0)
 - [Traccar](https://github.com/traccar/traccar) - GPS vehicle tracking platform. (License: Apache-2.0)
+- [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) - Unify Zigbee devices under one MQTT bridge, no vendor hub needed. (License: GPL-3.0)
 
 ## 🌐 Internet, News & Downloads
 
@@ -316,6 +324,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [PostHog](https://github.com/PostHog/posthog) - Product analytics you can self-host. (License: MIT)
 - [Wallos](https://github.com/ellite/Wallos) - Self-hosted subscription tracker that visualizes your recurring payments. (License: GPL-3.0)
 - [Firefly III](https://github.com/firefly-iii/firefly-iii) - A personal finances manager for expenses, budgets and accounts. (License: AGPL-3.0)
+- [Actual Budget](https://github.com/actualbudget/actual) - Local-first, end-to-end encrypted personal budgeting. (License: MIT)
 
 ## 🏢 Business & Work
 
