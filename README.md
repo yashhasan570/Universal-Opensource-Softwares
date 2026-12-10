@@ -56,6 +56,9 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Seerr](https://github.com/seerr-team/seerr) - Media request and discovery manager for Jellyfin, Plex and Emby. (License: MIT)
 - [Snapcast](https://github.com/snapcast/snapcast) - Synchronous multiroom audio player. (License: GPL-3.0)
 - [Tube Archivist](https://github.com/tubearchivist/tubearchivist) - A self-hosted YouTube archive player with subscriptions and search. (License: GPL-3.0)
+- [Radarr](https://github.com/Radarr/Radarr) - Movie library automation, a Sonarr fork for films. (License: GPL-3.0)
+- [Bazarr](https://github.com/morpheus65535/bazarr) - Automatic subtitle downloads for your media library. (License: GPL-3.0)
+- [Calibre-Web](https://github.com/janeczku/calibre-web) - A web app for browsing, reading and downloading your Calibre ebook library. (License: GPL-3.0)
 
 ## 🎮 Games & Emulation
 
@@ -176,6 +179,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Notesnook](https://github.com/streetwriters/notesnook) - End-to-end encrypted notes that stay private and sync everywhere. (License: GPL-3.0)
 - [linkding](https://github.com/sissbruecker/linkding) - Minimal, fast self-hosted bookmark manager. (License: MIT)
 - [Linkwarden](https://github.com/linkwarden/linkwarden) - Collaborative bookmark manager that archives pages. (License: AGPL-3.0)
+- [WeKan](https://github.com/wekan/wekan) - An open-source kanban board for task tracking. (License: MIT)
 
 ## 💬 Communication & Social
 
@@ -314,6 +318,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge) - The RSS feed for websites missing one. (License: Unlicense)
 - [Redlib](https://github.com/redlib-org/redlib) - A private front-end for Reddit. (License: AGPL-3.0)
 - [slskd](https://github.com/slskd/slskd) - A modern client-server app for the Soulseek file-sharing network. (License: AGPL-3.0)
+- [CommaFeed](https://github.com/Athou/commafeed) - A lightweight, self-hosted Google Reader-style RSS reader. (License: Apache-2.0)
 
 ## 💰 Finance & Data
 
@@ -338,6 +343,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Medusa](https://github.com/medusajs/medusa) - Headless commerce platform for custom storefronts. (License: MIT)
 - [pretix](https://github.com/pretix/pretix) - Event ticketing software you can self-host. (License: AGPL-3.0)
 - [Docmost](https://github.com/docmost/docmost) - An open-source collaborative wiki and documentation platform for teams. (License: AGPL-3.0)
+- [Plausible](https://github.com/plausible/analytics) - Lightweight, privacy-friendly web analytics, no cookies needed. (License: AGPL-3.0)
 
 ## 📡 Server & Infrastructure
 
@@ -376,6 +382,8 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place. (License: AGPL-3.0)
 - [Apprise](https://github.com/caronc/apprise) - Push notifications that work with just about every platform. (License: BSD-2-Clause)
 - [APISIX](https://github.com/apache/apisix) - The cloud-native API gateway and AI gateway. (License: Apache-2.0)
+- [Radicale](https://github.com/Kozea/Radicale) - A small CalDAV and CardDAV server for calendars and contacts. (License: GPL-3.0)
+- [Baikal](https://github.com/sabre-io/Baikal) - A CalDAV and CardDAV server built on the sabre/dav library. (License: GPL-3.0)
 
 ## 🛠 Developer Tools
 
