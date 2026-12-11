@@ -59,6 +59,10 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [Radarr](https://github.com/Radarr/Radarr) - Movie library automation, a Sonarr fork for films. (License: GPL-3.0)
 - [Bazarr](https://github.com/morpheus65535/bazarr) - Automatic subtitle downloads for your media library. (License: GPL-3.0)
 - [Calibre-Web](https://github.com/janeczku/calibre-web) - A web app for browsing, reading and downloading your Calibre ebook library. (License: GPL-3.0)
+- [Mopidy](https://github.com/mopidy/mopidy) - An extensible music server that plays local and streaming sources. (License: Apache-2.0)
+- [Ampache](https://github.com/ampache/ampache) - A web-based audio and video streaming and catalog server. (License: AGPL-3.0)
+- [beets](https://github.com/beetbox/beets) - A music library manager that tags and organizes your collection. (License: MIT)
+- [Tautulli](https://github.com/Tautulli/Tautulli) - Monitoring and stats for your Plex media server. (License: GPL-3.0)
 
 ## 🎮 Games & Emulation
 
@@ -104,6 +108,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [LanguageTool](https://github.com/languagetool-org/languagetool) - Grammar and style checker for 25+ languages. (License: LGPL-2.1)
 - [ConvertX](https://github.com/C4illin/ConvertX) - Self-hosted online file converter supporting 1000+ formats. (License: AGPL-3.0)
 - [Matchering](https://github.com/sergree/matchering) - Open-source audio matching and mastering. (License: GPL-3.0)
+- [darktable](https://github.com/darktable-org/darktable) - An open photography workflow app: raw editing and lighttable management. (License: GPL-3.0)
 
 ## 🤖 Personal AI
 
@@ -226,6 +231,8 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [2FAuth](https://github.com/Bubka/2FAuth) - A web app to manage your Two-Factor Authentication accounts and codes. (License: AGPL-3.0)
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ad blocking and DNS filtering for your whole home. (License: GPL-3.0)
 - [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) - A self-hosted DNS server with ad blocking and DNS-over-TLS. (License: GPL-3.0)
+- [authentik](https://github.com/goauthentik/authentik) - Self-hosted identity provider with SSO, MFA and SAML/OIDC. (License: MIT (core; enterprise dir separate))
+- [Authelia](https://github.com/authelia/authelia) - Single sign-on and two-factor portal for your self-hosted apps. (License: Apache-2.0)
 
 ## 💾 Photos, Files & Personal Cloud
 
@@ -384,6 +391,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [APISIX](https://github.com/apache/apisix) - The cloud-native API gateway and AI gateway. (License: Apache-2.0)
 - [Radicale](https://github.com/Kozea/Radicale) - A small CalDAV and CardDAV server for calendars and contacts. (License: GPL-3.0)
 - [Baikal](https://github.com/sabre-io/Baikal) - A CalDAV and CardDAV server built on the sabre/dav library. (License: GPL-3.0)
+- [Dokploy](https://github.com/Dokploy/dokploy) - A self-hosted PaaS for deploying apps and databases via Docker. (License: Apache-2.0 (core))
 
 ## 🛠 Developer Tools
 
