@@ -2,25 +2,25 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **358 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **384 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
-- [🎬 Media & Entertainment](#media--entertainment) (29)
+- [🎬 Media & Entertainment](#media--entertainment) (37)
 - [🎮 Games & Emulation](#games--emulation) (16)
-- [🎨 Creative & Editing](#creative--editing) (23)
+- [🎨 Creative & Editing](#creative--editing) (24)
 - [🤖 Personal AI](#personal-ai) (23)
-- [🗂 Productivity & Knowledge](#productivity--knowledge) (46)
-- [💬 Communication & Social](#communication--social) (17)
-- [🔐 Security & Privacy](#security--privacy) (17)
+- [🗂 Productivity & Knowledge](#productivity--knowledge) (47)
+- [💬 Communication & Social](#communication--social) (21)
+- [🔐 Security & Privacy](#security--privacy) (21)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
 - [📱 Devices & Sync](#devices--sync) (14)
 - [🏠 Home & Lifestyle](#home--lifestyle) (13)
-- [🧭 Maps & Smart Home](#maps--smart-home) (5)
-- [🌐 Internet, News & Downloads](#internet-news--downloads) (25)
-- [💰 Finance & Data](#finance--data) (7)
-- [🏢 Business & Work](#business--work) (10)
-- [📡 Server & Infrastructure](#server--infrastructure) (35)
+- [🧭 Maps & Smart Home](#maps--smart-home) (6)
+- [🌐 Internet, News & Downloads](#internet-news--downloads) (26)
+- [💰 Finance & Data](#finance--data) (8)
+- [🏢 Business & Work](#business--work) (12)
+- [📡 Server & Infrastructure](#server--infrastructure) (38)
 - [🛠 Developer Tools](#developer-tools) (60)
 
 
@@ -351,6 +351,7 @@ A curated collection of **358 free, open-source softwares** worth keeping on eve
 - [pretix](https://github.com/pretix/pretix) - Event ticketing software you can self-host. (License: AGPL-3.0)
 - [Docmost](https://github.com/docmost/docmost) - An open-source collaborative wiki and documentation platform for teams. (License: AGPL-3.0)
 - [Plausible](https://github.com/plausible/analytics) - Lightweight, privacy-friendly web analytics, no cookies needed. (License: AGPL-3.0)
+- [BookStack](https://github.com/BookStackApp/BookStack) - A simple, self-hosted platform for organising and storing information, books and chapters. (License: MIT)
 
 ## 📡 Server & Infrastructure
 
