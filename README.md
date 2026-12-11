@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **384 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **385 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -10,7 +10,7 @@ A curated collection of **384 free, open-source softwares** worth keeping on eve
 - [🎮 Games & Emulation](#games--emulation) (16)
 - [🎨 Creative & Editing](#creative--editing) (24)
 - [🤖 Personal AI](#personal-ai) (23)
-- [🗂 Productivity & Knowledge](#productivity--knowledge) (47)
+- [🗂 Productivity & Knowledge](#productivity--knowledge) (48)
 - [💬 Communication & Social](#communication--social) (21)
 - [🔐 Security & Privacy](#security--privacy) (21)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
@@ -185,6 +185,7 @@ A curated collection of **384 free, open-source softwares** worth keeping on eve
 - [linkding](https://github.com/sissbruecker/linkding) - Minimal, fast self-hosted bookmark manager. (License: MIT)
 - [Linkwarden](https://github.com/linkwarden/linkwarden) - Collaborative bookmark manager that archives pages. (License: AGPL-3.0)
 - [WeKan](https://github.com/wekan/wekan) - An open-source kanban board for task tracking. (License: MIT)
+- [Grist](https://github.com/gristlabs/grist-core) - A self-hosted spreadsheet-database hybrid with Python formulas and views. (License: Apache-2.0)
 
 ## 💬 Communication & Social
 
