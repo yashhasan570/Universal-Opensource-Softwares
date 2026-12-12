@@ -186,6 +186,7 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Linkwarden](https://github.com/linkwarden/linkwarden) - Collaborative bookmark manager that archives pages. (License: AGPL-3.0)
 - [WeKan](https://github.com/wekan/wekan) - An open-source kanban board for task tracking. (License: MIT)
 - [Grist](https://github.com/gristlabs/grist-core) - A self-hosted spreadsheet-database hybrid with Python formulas and views. (License: Apache-2.0)
+- [AFFiNE](https://github.com/toeverything/AFFiNE) - An open workspace combining notes, docs and kanban boards. (License: MIT (core; backend server separate))
 
 ## 💬 Communication & Social
 
@@ -234,6 +235,9 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) - A self-hosted DNS server with ad blocking and DNS-over-TLS. (License: GPL-3.0)
 - [authentik](https://github.com/goauthentik/authentik) - Self-hosted identity provider with SSO, MFA and SAML/OIDC. (License: MIT (core; enterprise dir separate))
 - [Authelia](https://github.com/authelia/authelia) - Single sign-on and two-factor portal for your self-hosted apps. (License: Apache-2.0)
+- [KeePassXC](https://github.com/keepassxreboot/keepassxc) - A cross-platform, offline password manager storing your vault locally. (License: GPL-2.0/3.0)
+- [Passbolt](https://github.com/passbolt/passbolt_api) - A team password manager built for collaboration. (License: AGPL-3.0 (community edition))
+- [Infisical](https://github.com/Infisical/infisical) - An open-source secrets manager for teams and CI pipelines. (License: MIT (core; ee/ separate))
 
 ## 💾 Photos, Files & Personal Cloud
 
@@ -394,6 +398,10 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Radicale](https://github.com/Kozea/Radicale) - A small CalDAV and CardDAV server for calendars and contacts. (License: GPL-3.0)
 - [Baikal](https://github.com/sabre-io/Baikal) - A CalDAV and CardDAV server built on the sabre/dav library. (License: GPL-3.0)
 - [Dokploy](https://github.com/Dokploy/dokploy) - A self-hosted PaaS for deploying apps and databases via Docker. (License: Apache-2.0 (core))
+- [Glances](https://github.com/nicolargo/glances) - A cross-platform system monitoring tool with a web UI. (License: LGPL-3.0)
+- [Dashy](https://github.com/Lissy93/dashy) - A self-hosted personal dashboard with 100+ themes. (License: MIT)
+- [Homarr](https://github.com/homarr-labs/homarr) - A customizable dashboard for your server apps. (License: Apache-2.0)
+- [Homepage](https://github.com/gethomepage/homepage) - A modern, fully static home dashboard with service integrations. (License: GPL-3.0)
 
 ## 🛠 Developer Tools
 
