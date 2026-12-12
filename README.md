@@ -117,6 +117,7 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Mika](https://github.com/wangzan101/Mika) - An on-device AI agent for Android that operates apps and the web for you. (License: Apache-2.0)
 - [Ollama](https://github.com/ollama/ollama) - Run large language models locally with one command. (License: MIT)
 - [Open WebUI](https://github.com/open-webui/open-webui) - Web UI for local and remote LLMs. (License: BSD-3-Clause)
+- [Orkas](https://github.com/Orkas-AI/Orkas) - A local-first desktop workspace that coordinates AI agents across project files and tasks. (License: MIT)
 - [Dify](https://github.com/langgenius/dify) - Build AI apps and agent workflows visually. (License: Apache-2.0)
 - [New API](https://github.com/QuantumNous/new-api) - Self-hosted LLM API gateway and distribution. (License: AGPL-3.0)
 - [Rasa](https://github.com/RasaHQ/rasa) - Framework for building contextual chatbots. (License: Apache-2.0)
