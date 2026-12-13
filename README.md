@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **402 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **403 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated collection of **402 free, open-source softwares** worth keeping on eve
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (26)
 - [💰 Finance & Data](#finance--data) (8)
 - [🏢 Business & Work](#business--work) (13)
-- [📡 Server & Infrastructure](#server--infrastructure) (45)
+- [📡 Server & Infrastructure](#server--infrastructure) (46)
 - [🛠 Developer Tools](#developer-tools) (60)
 
 
@@ -411,6 +411,7 @@ A curated collection of **402 free, open-source softwares** worth keeping on eve
 - [Appwrite](https://github.com/appwrite/appwrite) - A self-hosted backend server with auth, databases and storage APIs. (License: BSD-3-Clause)
 - [Node-RED](https://github.com/node-red/node-red) - A flow-based visual tool for wiring together events and APIs. (License: Apache-2.0)
 - [Zabbix](https://github.com/zabbix/zabbix) - An enterprise-class network, server and application monitor. (License: AGPL-3.0)
+- [Restic](https://github.com/restic/restic) - A fast, secure and efficient backup program. (License: BSD-2-Clause)
 
 ## 🛠 Developer Tools
 
