@@ -187,6 +187,7 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [WeKan](https://github.com/wekan/wekan) - An open-source kanban board for task tracking. (License: MIT)
 - [Grist](https://github.com/gristlabs/grist-core) - A self-hosted spreadsheet-database hybrid with Python formulas and views. (License: Apache-2.0)
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - An open workspace combining notes, docs and kanban boards. (License: MIT (core; backend server separate))
+- [Leantime](https://github.com/Leantime/leantime) - A project management system built for non-PM minds. (License: AGPL-3.0)
 
 ## 💬 Communication & Social
 
@@ -293,6 +294,8 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Homebox](https://github.com/sysadminsmedia/homebox) - Self-hosted home inventory and storage organizer. (License: AGPL-3.0)
 - [wger](https://github.com/wger-project/wger) - Self-hosted workout, exercise and body-weight tracker. (License: AGPL-3.0)
 - [motionEye](https://github.com/motioneye-project/motioneye) - A web frontend for the motion daemon, turning IP cameras into a CCTV system. (License: GPL-3.0)
+- [OctoPrint](https://github.com/OctoPrint/OctoPrint) - A web interface for controlling and monitoring 3D printers. (License: AGPL-3.0)
+- [Klipper](https://github.com/Klipper3d/klipper) - Firmware that turns a Raspberry Pi into a fast 3D-printer controller. (License: GPL-3.0)
 
 ## 🧭 Maps & Smart Home
 
@@ -302,6 +305,7 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [StreetComplete](https://github.com/streetcomplete/StreetComplete) - Improve OpenStreetMap by answering simple quests. (License: GPL-3.0)
 - [Traccar](https://github.com/traccar/traccar) - GPS vehicle tracking platform. (License: Apache-2.0)
 - [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) - Unify Zigbee devices under one MQTT bridge, no vendor hub needed. (License: GPL-3.0)
+- [Homebridge](https://github.com/homebridge/homebridge) - A lightweight Node.js server that brings unsupported accessories into HomeKit. (License: Apache-2.0)
 
 ## 🌐 Internet, News & Downloads
 
@@ -357,6 +361,7 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Docmost](https://github.com/docmost/docmost) - An open-source collaborative wiki and documentation platform for teams. (License: AGPL-3.0)
 - [Plausible](https://github.com/plausible/analytics) - Lightweight, privacy-friendly web analytics, no cookies needed. (License: AGPL-3.0)
 - [BookStack](https://github.com/BookStackApp/BookStack) - A simple, self-hosted platform for organising and storing information, books and chapters. (License: MIT)
+- [EspoCRM](https://github.com/espocrm/espocrm) - An open-source CRM with sales, marketing and support modules. (License: AGPL-3.0)
 
 ## 📡 Server & Infrastructure
 
@@ -402,6 +407,9 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Dashy](https://github.com/Lissy93/dashy) - A self-hosted personal dashboard with 100+ themes. (License: MIT)
 - [Homarr](https://github.com/homarr-labs/homarr) - A customizable dashboard for your server apps. (License: Apache-2.0)
 - [Homepage](https://github.com/gethomepage/homepage) - A modern, fully static home dashboard with service integrations. (License: GPL-3.0)
+- [Appwrite](https://github.com/appwrite/appwrite) - A self-hosted backend server with auth, databases and storage APIs. (License: BSD-3-Clause)
+- [Node-RED](https://github.com/node-red/node-red) - A flow-based visual tool for wiring together events and APIs. (License: Apache-2.0)
+- [Zabbix](https://github.com/zabbix/zabbix) - An enterprise-class network, server and application monitor. (License: AGPL-3.0)
 
 ## 🛠 Developer Tools
 
