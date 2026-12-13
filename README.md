@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **385 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **402 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -10,17 +10,17 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [🎮 Games & Emulation](#games--emulation) (16)
 - [🎨 Creative & Editing](#creative--editing) (24)
 - [🤖 Personal AI](#personal-ai) (23)
-- [🗂 Productivity & Knowledge](#productivity--knowledge) (48)
-- [💬 Communication & Social](#communication--social) (21)
-- [🔐 Security & Privacy](#security--privacy) (21)
+- [🗂 Productivity & Knowledge](#productivity--knowledge) (50)
+- [💬 Communication & Social](#communication--social) (22)
+- [🔐 Security & Privacy](#security--privacy) (24)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
 - [📱 Devices & Sync](#devices--sync) (14)
-- [🏠 Home & Lifestyle](#home--lifestyle) (13)
-- [🧭 Maps & Smart Home](#maps--smart-home) (6)
+- [🏠 Home & Lifestyle](#home--lifestyle) (15)
+- [🧭 Maps & Smart Home](#maps--smart-home) (7)
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (26)
 - [💰 Finance & Data](#finance--data) (8)
-- [🏢 Business & Work](#business--work) (12)
-- [📡 Server & Infrastructure](#server--infrastructure) (38)
+- [🏢 Business & Work](#business--work) (13)
+- [📡 Server & Infrastructure](#server--infrastructure) (45)
 - [🛠 Developer Tools](#developer-tools) (60)
 
 
@@ -212,6 +212,7 @@ A curated collection of **385 free, open-source softwares** worth keeping on eve
 - [Flarum](https://github.com/flarum/framework) - A modern, lightweight forum for communities. (License: MIT)
 - [WriteFreely](https://github.com/writefreely/writefreely) - Clean, federated writing and publishing for blogs. (License: AGPL-3.0)
 - [Misskey](https://github.com/misskey-dev/misskey) - A feature-rich decentralized microblogging platform. (License: AGPL-3.0)
+- [Listmonk](https://github.com/knadh/listmonk) - A high-performance self-hosted newsletter and mailing list manager, single binary app. (License: AGPL-3.0)
 
 ## 🔐 Security & Privacy
 
