@@ -63,6 +63,8 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Ampache](https://github.com/ampache/ampache) - A web-based audio and video streaming and catalog server. (License: AGPL-3.0)
 - [beets](https://github.com/beetbox/beets) - A music library manager that tags and organizes your collection. (License: MIT)
 - [Tautulli](https://github.com/Tautulli/Tautulli) - Monitoring and stats for your Plex media server. (License: GPL-3.0)
+- [Koel](https://github.com/koel/koel) - A personal web audio streaming app for your own music. (License: MIT)
+- [AzuraCast](https://github.com/AzuraCast/AzuraCast) - A self-hosted web radio management suite. (License: AGPL-3.0)
 
 ## 🎮 Games & Emulation
 
@@ -188,6 +190,7 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Grist](https://github.com/gristlabs/grist-core) - A self-hosted spreadsheet-database hybrid with Python formulas and views. (License: Apache-2.0)
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - An open workspace combining notes, docs and kanban boards. (License: MIT (core; backend server separate))
 - [Leantime](https://github.com/Leantime/leantime) - A project management system built for non-PM minds. (License: AGPL-3.0)
+- [Rallly](https://github.com/lukevella/rallly) - A scheduling and polling tool for finding group meeting times. (License: AGPL-3.0)
 
 ## 💬 Communication & Social
 
@@ -213,6 +216,7 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [WriteFreely](https://github.com/writefreely/writefreely) - Clean, federated writing and publishing for blogs. (License: AGPL-3.0)
 - [Misskey](https://github.com/misskey-dev/misskey) - A feature-rich decentralized microblogging platform. (License: AGPL-3.0)
 - [Listmonk](https://github.com/knadh/listmonk) - A high-performance self-hosted newsletter and mailing list manager, single binary app. (License: AGPL-3.0)
+- [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) - An open-source web conferencing system for online classes. (License: LGPL-3.0)
 
 ## 🔐 Security & Privacy
 
@@ -261,6 +265,8 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Papermerge](https://github.com/papermerge/papermerge-core) - Scans, OCRs and organizes your paper documents like a digital archive. (License: Apache-2.0)
 - [PhotoPrism](https://github.com/photoprism/photoprism) - Self-hosted photo library with AI-powered search and face detection. (License: AGPL-3.0)
 - [copyparty](https://github.com/9001/copyparty) - Portable file server with accelerated resumable uploads, dedup and WebDAV. (License: MIT)
+- [Pydio Cells](https://github.com/pydio/cells) - An open-core document sharing and sync platform. (License: AGPL-3.0)
+- [Docspell](https://github.com/eikek/docspell) - A document organizer that auto-tags your paper trail. (License: AGPL-3.0)
 
 ## 📱 Devices & Sync
 
@@ -363,6 +369,10 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Plausible](https://github.com/plausible/analytics) - Lightweight, privacy-friendly web analytics, no cookies needed. (License: AGPL-3.0)
 - [BookStack](https://github.com/BookStackApp/BookStack) - A simple, self-hosted platform for organising and storing information, books and chapters. (License: MIT)
 - [EspoCRM](https://github.com/espocrm/espocrm) - An open-source CRM with sales, marketing and support modules. (License: AGPL-3.0)
+- [Saleor](https://github.com/saleor/saleor) - A GraphQL-first e-commerce platform. (License: BSD-3-Clause)
+- [Sylius](https://github.com/Sylius/Sylius) - A headless e-commerce framework built on Symfony. (License: MIT)
+- [Bagisto](https://github.com/bagisto/bagisto) - A Laravel-based open-source e-commerce platform. (License: MIT)
+- [Frappe](https://github.com/frappe/frappe) - The low-code framework behind ERPNext for building business apps. (License: MIT)
 
 ## 📡 Server & Infrastructure
 
