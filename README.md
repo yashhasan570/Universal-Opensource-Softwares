@@ -464,6 +464,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [octoDNS](https://github.com/octodns/octodns) - Manage DNS records across providers with code and CI. (License: MIT)
 - [Caddy](https://github.com/caddyserver/caddy) - Fast and extensible web server with automatic HTTPS. (License: Apache-2.0)
 - [Traefik](https://github.com/traefik/traefik) - Cloud-native reverse proxy and load balancer for containers. (License: MIT)
+- [Helix](https://github.com/helix-editor/helix) - Post-modern modal text editor written in Rust. (License: MPL-2.0)
 
 ## 🛠 Developer Tools
 
