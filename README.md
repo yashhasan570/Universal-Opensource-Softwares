@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **428 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **429 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -10,7 +10,7 @@ A curated collection of **428 free, open-source softwares** worth keeping on eve
 - [🎮 Games & Emulation](#games--emulation) (16)
 - [🎨 Creative & Editing](#creative--editing) (24)
 - [🤖 Personal AI](#personal-ai) (23)
-- [🗂 Productivity & Knowledge](#productivity--knowledge) (53)
+- [🗂 Productivity & Knowledge](#productivity--knowledge) (54)
 - [💬 Communication & Social](#communication--social) (24)
 - [🔐 Security & Privacy](#security--privacy) (24)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (20)
@@ -194,6 +194,7 @@ A curated collection of **428 free, open-source softwares** worth keeping on eve
 - [Rallly](https://github.com/lukevella/rallly) - A scheduling and polling tool for finding group meeting times. (License: AGPL-3.0)
 - [Memos](https://github.com/usememos/memos) - A lightweight, self-hosted note-taking and journaling service. (License: MIT)
 - [CryptPad](https://github.com/cryptpad/cryptpad) - An end-to-end encrypted collaborative office and document suite. (License: AGPL-3.0)
+- [Kolibri](https://github.com/learningequality/kolibri) - An offline-first learning platform that runs on low-powered devices. (License: MIT)
 
 ## 💬 Communication & Social
 
