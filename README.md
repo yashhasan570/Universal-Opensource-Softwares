@@ -300,6 +300,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Lutris](https://github.com/lutris/lutris) - Open gaming platform that manages and launches games from every store and emulator. (License: GPL-3.0)
 - [UpSnap](https://github.com/seriousm4x/UpSnap) - A simple Wake-on-LAN web app to wake your devices. (License: MIT)
 - [ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) - A lightweight utility that syncs your clipboard across devices, end-to-end encrypted. (License: GPL-3.0)
+- [workout-cool](https://github.com/workout-cool/workout-cool) - Open-source fitness coaching with workout plans and progress tracking. (License: MIT)
 
 ## 🏠 Home & Lifestyle
 
