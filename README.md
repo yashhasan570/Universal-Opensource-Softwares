@@ -465,6 +465,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Caddy](https://github.com/caddyserver/caddy) - Fast and extensible web server with automatic HTTPS. (License: Apache-2.0)
 - [Traefik](https://github.com/traefik/traefik) - Cloud-native reverse proxy and load balancer for containers. (License: MIT)
 - [Helix](https://github.com/helix-editor/helix) - Post-modern modal text editor written in Rust. (License: MPL-2.0)
+- [fd](https://github.com/sharkdp/fd) - Simple, fast and user-friendly alternative to find. (License: Apache-2.0)
 
 ## 🛠 Developer Tools
 
