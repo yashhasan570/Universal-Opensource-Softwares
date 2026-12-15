@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **430 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **431 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -12,7 +12,7 @@ A curated collection of **430 free, open-source softwares** worth keeping on eve
 - [🤖 Personal AI](#personal-ai) (23)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (54)
 - [💬 Communication & Social](#communication--social) (24)
-- [🔐 Security & Privacy](#security--privacy) (24)
+- [🔐 Security & Privacy](#security--privacy) (25)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (20)
 - [📱 Devices & Sync](#devices--sync) (14)
 - [🏠 Home & Lifestyle](#home--lifestyle) (16)
@@ -249,6 +249,7 @@ A curated collection of **430 free, open-source softwares** worth keeping on eve
 - [KeePassXC](https://github.com/keepassxreboot/keepassxc) - A cross-platform, offline password manager storing your vault locally. (License: GPL-2.0/3.0)
 - [Passbolt](https://github.com/passbolt/passbolt_api) - A team password manager built for collaboration. (License: AGPL-3.0 (community edition))
 - [Infisical](https://github.com/Infisical/infisical) - An open-source secrets manager for teams and CI pipelines. (License: MIT (core; ee/ separate))
+- [lldap](https://github.com/lldap/lldap) - A lightweight authentication server with LDAP and a web UI. (License: GPL-3.0)
 
 ## 💾 Photos, Files & Personal Cloud
 
