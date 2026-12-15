@@ -468,6 +468,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [fd](https://github.com/sharkdp/fd) - Simple, fast and user-friendly alternative to find. (License: Apache-2.0)
 - [yazi](https://github.com/sxyazi/yazi) - Blazing fast terminal file manager written in Rust. (License: MIT)
 - [cheat.sh](https://github.com/chubin/cheat.sh) - The only cheat sheet you need, straight from the terminal. (License: MIT)
+- [Alacritty](https://github.com/alacritty/alacritty) - Cross-platform, GPU-accelerated terminal emulator. (License: Apache-2.0)
 
 ## 🛠 Developer Tools
 
