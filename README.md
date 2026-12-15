@@ -362,6 +362,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [nzbget](https://github.com/nzbgetcom/nzbget) - A reliable Usenet downloader focused on speed and automation. (License: GPL-2.0)
 - [AB Download Manager](https://github.com/amir1376/ab-download-manager) - A fast, modern download manager with browser integration. (License: Apache-2.0)
 - [Gopeed](https://github.com/GopeedLab/gopeed) - A high-speed downloader supporting HTTP, BitTorrent and more. (License: GPL-3.0)
+- [RSSHub](https://github.com/DIYgod/RSSHub) - Turns almost everything into an RSS feed. (License: AGPL-3.0)
 
 ## 💰 Finance & Data
 
