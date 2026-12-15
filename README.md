@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **443 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **444 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -17,7 +17,7 @@ A curated collection of **443 free, open-source softwares** worth keeping on eve
 - [📱 Devices & Sync](#devices--sync) (14)
 - [🏠 Home & Lifestyle](#home--lifestyle) (16)
 - [🧭 Maps & Smart Home](#maps--smart-home) (8)
-- [🌐 Internet, News & Downloads](#internet-news--downloads) (31)
+- [🌐 Internet, News & Downloads](#internet-news--downloads) (32)
 - [💰 Finance & Data](#finance--data) (8)
 - [🏢 Business & Work](#business--work) (22)
 - [📡 Server & Infrastructure](#server--infrastructure) (53)
@@ -360,6 +360,7 @@ A curated collection of **443 free, open-source softwares** worth keeping on eve
 - [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - A proxy server that solves Cloudflare challenges for indexers. (License: MIT)
 - [nzbget](https://github.com/nzbgetcom/nzbget) - A reliable Usenet downloader focused on speed and automation. (License: GPL-2.0)
 - [AB Download Manager](https://github.com/amir1376/ab-download-manager) - A fast, modern download manager with browser integration. (License: Apache-2.0)
+- [Gopeed](https://github.com/GopeedLab/gopeed) - A high-speed downloader supporting HTTP, BitTorrent and more. (License: GPL-3.0)
 
 ## 💰 Finance & Data
 
