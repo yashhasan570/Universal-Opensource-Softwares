@@ -2,25 +2,25 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **445 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **471 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
 - [🎬 Media & Entertainment](#media--entertainment) (41)
 - [🎮 Games & Emulation](#games--emulation) (16)
-- [🎨 Creative & Editing](#creative--editing) (25)
-- [🤖 Personal AI](#personal-ai) (23)
+- [🎨 Creative & Editing](#creative--editing) (28)
+- [🤖 Personal AI](#personal-ai) (26)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (54)
 - [💬 Communication & Social](#communication--social) (25)
-- [🔐 Security & Privacy](#security--privacy) (28)
+- [🔐 Security & Privacy](#security--privacy) (30)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (20)
-- [📱 Devices & Sync](#devices--sync) (14)
-- [🏠 Home & Lifestyle](#home--lifestyle) (16)
+- [📱 Devices & Sync](#devices--sync) (16)
+- [🏠 Home & Lifestyle](#home--lifestyle) (17)
 - [🧭 Maps & Smart Home](#maps--smart-home) (8)
-- [🌐 Internet, News & Downloads](#internet-news--downloads) (32)
+- [🌐 Internet, News & Downloads](#internet-news--downloads) (34)
 - [💰 Finance & Data](#finance--data) (8)
-- [🏢 Business & Work](#business--work) (22)
-- [📡 Server & Infrastructure](#server--infrastructure) (53)
+- [🏢 Business & Work](#business--work) (26)
+- [📡 Server & Infrastructure](#server--infrastructure) (62)
 - [🛠 Developer Tools](#developer-tools) (60)
 
 
