@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **435 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **436 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated collection of **435 free, open-source softwares** worth keeping on eve
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (30)
 - [💰 Finance & Data](#finance--data) (8)
 - [🏢 Business & Work](#business--work) (20)
-- [📡 Server & Infrastructure](#server--infrastructure) (50)
+- [📡 Server & Infrastructure](#server--infrastructure) (51)
 - [🛠 Developer Tools](#developer-tools) (60)
 
 
@@ -444,6 +444,7 @@ A curated collection of **435 free, open-source softwares** worth keeping on eve
 - [IT-Tools](https://github.com/CorentinTh/it-tools) - A collection of handy online tools for developers, self-hosted. (License: GPL-3.0)
 - [Scrutiny](https://github.com/analogj/scrutiny) - Hard drive S.M.A.R.T monitoring with failure thresholds. (License: MIT)
 - [Ungoogled-Chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Google Chromium without Google integration and background requests. (License: BSD-3-Clause)
+- [Harbor](https://github.com/goharbor/harbor) - A cloud-native container registry with vulnerability scanning. (License: Apache-2.0)
 
 ## 🛠 Developer Tools
 
