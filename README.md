@@ -348,6 +348,7 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Prowlarr](https://github.com/Prowlarr/Prowlarr) - An indexer manager and proxy for your *arr apps. (License: GPL-3.0)
 - [SABnzbd](https://github.com/sabnzbd/sabnzbd) - An automated Usenet downloader with a web UI. (License: GPL-2.0/3.0)
 - [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - A proxy server that solves Cloudflare challenges for indexers. (License: MIT)
+- [nzbget](https://github.com/nzbgetcom/nzbget) - A reliable Usenet downloader focused on speed and automation. (License: GPL-2.0)
 
 ## 💰 Finance & Data
 
