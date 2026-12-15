@@ -414,6 +414,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Plane](https://github.com/makeplane/plane) - Open-source alternative to Jira, Linear and ClickUp. (License: AGPL-3.0)
 - [ERPNext](https://github.com/frappe/erpnext) - Free and open-source enterprise resource planning. (License: GPL-3.0)
 - [Dolibarr](https://github.com/dolibarr/dolibarr) - Modern ERP and CRM for companies and freelancers. (License: GPL-3.0)
+- [JeecgBoot](https://github.com/jeecgboot/JeecgBoot) - Open-source AI low-code platform for building business systems. (License: Apache-2.0)
 
 ## 📡 Server & Infrastructure
 
