@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **421 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **422 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -19,7 +19,7 @@ A curated collection of **421 free, open-source softwares** worth keeping on eve
 - [🧭 Maps & Smart Home](#maps--smart-home) (8)
 - [🌐 Internet, News & Downloads](#internet-news--downloads) (30)
 - [💰 Finance & Data](#finance--data) (8)
-- [🏢 Business & Work](#business--work) (17)
+- [🏢 Business & Work](#business--work) (18)
 - [📡 Server & Infrastructure](#server--infrastructure) (46)
 - [🛠 Developer Tools](#developer-tools) (60)
 
@@ -381,6 +381,7 @@ A curated collection of **421 free, open-source softwares** worth keeping on eve
 - [Sylius](https://github.com/Sylius/Sylius) - A headless e-commerce framework built on Symfony. (License: MIT)
 - [Bagisto](https://github.com/bagisto/bagisto) - A Laravel-based open-source e-commerce platform. (License: MIT)
 - [Frappe](https://github.com/frappe/frappe) - The low-code framework behind ERPNext for building business apps. (License: MIT)
+- [InvenTree](https://github.com/inventree/InvenTree) - An open-source inventory management system for parts and stock. (License: MIT)
 
 ## 📡 Server & Infrastructure
 
