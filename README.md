@@ -114,6 +114,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Matchering](https://github.com/sergree/matchering) - Open-source audio matching and mastering. (License: GPL-3.0)
 - [darktable](https://github.com/darktable-org/darktable) - An open photography workflow app: raw editing and lighttable management. (License: GPL-3.0)
 - [InvokeAI](https://github.com/invoke-ai/InvokeAI) - A creative engine for stable diffusion image generation. (License: Apache-2.0)
+- [ShareX](https://github.com/ShareX/ShareX) - Screen capture, file sharing and productivity tool for Windows. (License: GPL-3.0)
 
 ## 🤖 Personal AI
 
