@@ -321,6 +321,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [OctoPrint](https://github.com/OctoPrint/OctoPrint) - A web interface for controlling and monitoring 3D printers. (License: AGPL-3.0)
 - [Klipper](https://github.com/Klipper3d/klipper) - Firmware that turns a Raspberry Pi into a fast 3D-printer controller. (License: GPL-3.0)
 - [FitTrackee](https://github.com/SamR1/FitTrackee) - A self-hosted workout tracker with maps and statistics. (License: AGPL-3.0)
+- [wanderer](https://github.com/flomp/wanderer) - Self-hosted trail database to save your adventures. (License: AGPL-3.0)
 
 ## 🧭 Maps & Smart Home
 
