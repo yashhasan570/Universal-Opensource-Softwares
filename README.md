@@ -400,6 +400,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Zammad](https://github.com/zammad/zammad) - A web-based helpdesk and ticketing system with multi-channel support. (License: AGPL-3.0)
 - [Plane](https://github.com/makeplane/plane) - Open-source alternative to Jira, Linear and ClickUp. (License: AGPL-3.0)
 - [ERPNext](https://github.com/frappe/erpnext) - Free and open-source enterprise resource planning. (License: GPL-3.0)
+- [Dolibarr](https://github.com/dolibarr/dolibarr) - Modern ERP and CRM for companies and freelancers. (License: GPL-3.0)
 
 ## 📡 Server & Infrastructure
 
