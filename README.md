@@ -256,6 +256,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Gluetun](https://github.com/qdm12/gluetun) - A VPN client in a thin Docker container for many providers. (License: MIT)
 - [Nebula](https://github.com/slackhq/nebula) - A scalable overlay networking tool for secure mesh connectivity. (License: MIT)
 - [sshuttle](https://github.com/sshuttle/sshuttle) - A transparent proxy over SSH, a poor man's VPN. (License: LGPL-2.1)
+- [Xray](https://github.com/XTLS/Xray-core) - Network proxy platform supporting V2Ray protocols and XTLS. (License: MPL-2.0)
 
 ## 💾 Photos, Files & Personal Cloud
 
