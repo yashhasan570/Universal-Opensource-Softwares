@@ -2,11 +2,11 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **427 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **428 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
-- [🎬 Media & Entertainment](#media--entertainment) (39)
+- [🎬 Media & Entertainment](#media--entertainment) (40)
 - [🎮 Games & Emulation](#games--emulation) (16)
 - [🎨 Creative & Editing](#creative--editing) (24)
 - [🤖 Personal AI](#personal-ai) (23)
@@ -65,6 +65,7 @@ A curated collection of **427 free, open-source softwares** worth keeping on eve
 - [Tautulli](https://github.com/Tautulli/Tautulli) - Monitoring and stats for your Plex media server. (License: GPL-3.0)
 - [Koel](https://github.com/koel/koel) - A personal web audio streaming app for your own music. (License: MIT)
 - [AzuraCast](https://github.com/AzuraCast/AzuraCast) - A self-hosted web radio management suite. (License: AGPL-3.0)
+- [MediaCMS](https://github.com/mediacms-io/mediacms) - A modern, fully featured video and media CMS portal. (License: AGPL-3.0)
 
 ## 🎮 Games & Emulation
 
