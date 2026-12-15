@@ -470,6 +470,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [cheat.sh](https://github.com/chubin/cheat.sh) - The only cheat sheet you need, straight from the terminal. (License: MIT)
 - [Alacritty](https://github.com/alacritty/alacritty) - Cross-platform, GPU-accelerated terminal emulator. (License: Apache-2.0)
 - [kitty](https://github.com/kovidgoyal/kitty) - Fast, feature-rich, cross-platform terminal emulator on the GPU. (License: GPL-3.0)
+- [Windows Terminal](https://github.com/microsoft/terminal) - The new Windows Terminal and the original console host. (License: MIT)
 
 ## 🛠 Developer Tools
 
