@@ -143,6 +143,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Vane](https://github.com/ItzCrazyKns/Vane) - An open-source AI-powered answering engine. (License: MIT)
 - [Handy](https://github.com/cjpais/Handy) - Free, open-source speech-to-text for your desktop. (License: MIT)
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - All-in-one AI app to chat with your documents and models, self-hosted. (License: MIT)
+- [DeepTutor](https://github.com/HKUDS/DeepTutor) - Lifelong personalized tutoring built on open-source AI agents. (License: Apache-2.0)
 
 ## 🗂 Productivity & Knowledge
 
