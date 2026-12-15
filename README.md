@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **444 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **445 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -11,7 +11,7 @@ A curated collection of **444 free, open-source softwares** worth keeping on eve
 - [🎨 Creative & Editing](#creative--editing) (25)
 - [🤖 Personal AI](#personal-ai) (23)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (54)
-- [💬 Communication & Social](#communication--social) (24)
+- [💬 Communication & Social](#communication--social) (25)
 - [🔐 Security & Privacy](#security--privacy) (28)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (20)
 - [📱 Devices & Sync](#devices--sync) (14)
@@ -224,6 +224,7 @@ A curated collection of **444 free, open-source softwares** worth keeping on eve
 - [Listmonk](https://github.com/knadh/listmonk) - A high-performance self-hosted newsletter and mailing list manager, single binary app. (License: AGPL-3.0)
 - [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) - An open-source web conferencing system for online classes. (License: LGPL-3.0)
 - [Friendica](https://github.com/friendica/friendica) - A decentralized social network server that federates with the big platforms. (License: AGPL-3.0)
+- [Postal](https://github.com/postalserver/postal) - A fully featured open-source mail delivery platform. (License: MIT)
 
 ## 🔐 Security & Privacy
 
