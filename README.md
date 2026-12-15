@@ -140,6 +140,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - Runs GGUF AI models locally from one file with a KoboldAI-style UI. (License: AGPL-3.0)
 - [WebLLM](https://github.com/mlc-ai/web-llm) - Runs LLMs entirely in your browser with WebGPU, nothing leaves the device. (License: Apache-2.0)
 - [Vane](https://github.com/ItzCrazyKns/Vane) - An open-source AI-powered answering engine. (License: MIT)
+- [Handy](https://github.com/cjpais/Handy) - Free, open-source speech-to-text for your desktop. (License: MIT)
 
 ## 🗂 Productivity & Knowledge
 
