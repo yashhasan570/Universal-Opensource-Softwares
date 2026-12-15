@@ -399,6 +399,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Snipe-IT](https://github.com/snipe/snipe-it) - A free open-source IT asset and license management system. (License: AGPL-3.0)
 - [Zammad](https://github.com/zammad/zammad) - A web-based helpdesk and ticketing system with multi-channel support. (License: AGPL-3.0)
 - [Plane](https://github.com/makeplane/plane) - Open-source alternative to Jira, Linear and ClickUp. (License: AGPL-3.0)
+- [ERPNext](https://github.com/frappe/erpnext) - Free and open-source enterprise resource planning. (License: GPL-3.0)
 
 ## 📡 Server & Infrastructure
 
