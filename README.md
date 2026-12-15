@@ -2,24 +2,24 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **403 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **421 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
-- [🎬 Media & Entertainment](#media--entertainment) (37)
+- [🎬 Media & Entertainment](#media--entertainment) (39)
 - [🎮 Games & Emulation](#games--emulation) (16)
 - [🎨 Creative & Editing](#creative--editing) (24)
 - [🤖 Personal AI](#personal-ai) (23)
-- [🗂 Productivity & Knowledge](#productivity--knowledge) (50)
-- [💬 Communication & Social](#communication--social) (22)
+- [🗂 Productivity & Knowledge](#productivity--knowledge) (52)
+- [💬 Communication & Social](#communication--social) (24)
 - [🔐 Security & Privacy](#security--privacy) (24)
-- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (18)
+- [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (20)
 - [📱 Devices & Sync](#devices--sync) (14)
-- [🏠 Home & Lifestyle](#home--lifestyle) (15)
-- [🧭 Maps & Smart Home](#maps--smart-home) (7)
-- [🌐 Internet, News & Downloads](#internet-news--downloads) (26)
+- [🏠 Home & Lifestyle](#home--lifestyle) (16)
+- [🧭 Maps & Smart Home](#maps--smart-home) (8)
+- [🌐 Internet, News & Downloads](#internet-news--downloads) (30)
 - [💰 Finance & Data](#finance--data) (8)
-- [🏢 Business & Work](#business--work) (13)
+- [🏢 Business & Work](#business--work) (17)
 - [📡 Server & Infrastructure](#server--infrastructure) (46)
 - [🛠 Developer Tools](#developer-tools) (60)
 
@@ -191,6 +191,7 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - An open workspace combining notes, docs and kanban boards. (License: MIT (core; backend server separate))
 - [Leantime](https://github.com/Leantime/leantime) - A project management system built for non-PM minds. (License: AGPL-3.0)
 - [Rallly](https://github.com/lukevella/rallly) - A scheduling and polling tool for finding group meeting times. (License: AGPL-3.0)
+- [Memos](https://github.com/usememos/memos) - A lightweight, self-hosted note-taking and journaling service. (License: MIT)
 
 ## 💬 Communication & Social
 
