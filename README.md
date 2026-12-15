@@ -217,6 +217,7 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Misskey](https://github.com/misskey-dev/misskey) - A feature-rich decentralized microblogging platform. (License: AGPL-3.0)
 - [Listmonk](https://github.com/knadh/listmonk) - A high-performance self-hosted newsletter and mailing list manager, single binary app. (License: AGPL-3.0)
 - [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) - An open-source web conferencing system for online classes. (License: LGPL-3.0)
+- [Friendica](https://github.com/friendica/friendica) - A decentralized social network server that federates with the big platforms. (License: AGPL-3.0)
 
 ## 🔐 Security & Privacy
 
@@ -303,6 +304,7 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [motionEye](https://github.com/motioneye-project/motioneye) - A web frontend for the motion daemon, turning IP cameras into a CCTV system. (License: GPL-3.0)
 - [OctoPrint](https://github.com/OctoPrint/OctoPrint) - A web interface for controlling and monitoring 3D printers. (License: AGPL-3.0)
 - [Klipper](https://github.com/Klipper3d/klipper) - Firmware that turns a Raspberry Pi into a fast 3D-printer controller. (License: GPL-3.0)
+- [FitTrackee](https://github.com/SamR1/FitTrackee) - A self-hosted workout tracker with maps and statistics. (License: AGPL-3.0)
 
 ## 🧭 Maps & Smart Home
 
@@ -313,6 +315,7 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Traccar](https://github.com/traccar/traccar) - GPS vehicle tracking platform. (License: Apache-2.0)
 - [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) - Unify Zigbee devices under one MQTT bridge, no vendor hub needed. (License: GPL-3.0)
 - [Homebridge](https://github.com/homebridge/homebridge) - A lightweight Node.js server that brings unsupported accessories into HomeKit. (License: Apache-2.0)
+- [Dawarich](https://github.com/Freika/dawarich) - A self-hosted location history tracker, a Google Timeline alternative. (License: AGPL-3.0)
 
 ## 🌐 Internet, News & Downloads
 
@@ -342,6 +345,9 @@ A curated collection of **403 free, open-source softwares** worth keeping on eve
 - [Redlib](https://github.com/redlib-org/redlib) - A private front-end for Reddit. (License: AGPL-3.0)
 - [slskd](https://github.com/slskd/slskd) - A modern client-server app for the Soulseek file-sharing network. (License: AGPL-3.0)
 - [CommaFeed](https://github.com/Athou/commafeed) - A lightweight, self-hosted Google Reader-style RSS reader. (License: Apache-2.0)
+- [Prowlarr](https://github.com/Prowlarr/Prowlarr) - An indexer manager and proxy for your *arr apps. (License: GPL-3.0)
+- [SABnzbd](https://github.com/sabnzbd/sabnzbd) - An automated Usenet downloader with a web UI. (License: GPL-2.0/3.0)
+- [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - A proxy server that solves Cloudflare challenges for indexers. (License: MIT)
 
 ## 💰 Finance & Data
 
