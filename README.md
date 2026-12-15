@@ -257,6 +257,7 @@ A curated collection of **445 free, open-source softwares** worth keeping on eve
 - [Nebula](https://github.com/slackhq/nebula) - A scalable overlay networking tool for secure mesh connectivity. (License: MIT)
 - [sshuttle](https://github.com/sshuttle/sshuttle) - A transparent proxy over SSH, a poor man's VPN. (License: LGPL-2.1)
 - [Xray](https://github.com/XTLS/Xray-core) - Network proxy platform supporting V2Ray protocols and XTLS. (License: MPL-2.0)
+- [FlClash](https://github.com/concord-net/FlClash) - Multi-platform proxy client based on ClashMeta. (License: GPL-3.0)
 
 ## 💾 Photos, Files & Personal Cloud
 
