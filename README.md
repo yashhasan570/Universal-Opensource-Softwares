@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated collection of **433 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
+A curated collection of **434 free, open-source softwares** worth keeping on every device and server: media centers, self-hosted services, personal AI, privacy tools, productivity apps and everyday utilities. Every entry links to the original, actively developed source code. Where several projects serve the same job, only the strongest one is listed.
 
 ## Contents
 
@@ -12,7 +12,7 @@ A curated collection of **433 free, open-source softwares** worth keeping on eve
 - [🤖 Personal AI](#personal-ai) (23)
 - [🗂 Productivity & Knowledge](#productivity--knowledge) (54)
 - [💬 Communication & Social](#communication--social) (24)
-- [🔐 Security & Privacy](#security--privacy) (26)
+- [🔐 Security & Privacy](#security--privacy) (27)
 - [💾 Photos, Files & Personal Cloud](#photos-files--personal-cloud) (20)
 - [📱 Devices & Sync](#devices--sync) (14)
 - [🏠 Home & Lifestyle](#home--lifestyle) (16)
@@ -251,6 +251,7 @@ A curated collection of **433 free, open-source softwares** worth keeping on eve
 - [Infisical](https://github.com/Infisical/infisical) - An open-source secrets manager for teams and CI pipelines. (License: MIT (core; ee/ separate))
 - [lldap](https://github.com/lldap/lldap) - A lightweight authentication server with LDAP and a web UI. (License: GPL-3.0)
 - [Gluetun](https://github.com/qdm12/gluetun) - A VPN client in a thin Docker container for many providers. (License: MIT)
+- [Nebula](https://github.com/slackhq/nebula) - A scalable overlay networking tool for secure mesh connectivity. (License: MIT)
 
 ## 💾 Photos, Files & Personal Cloud
 
